@@ -34,6 +34,11 @@ public class LinkedList{
 
     }
 
+    public void print(){
+        Node temp = head;
+        while()
+    }
+
     public static void main(String args[]){
         LinkedList ll = new LinkedList();
         ll.addFirst(2);
